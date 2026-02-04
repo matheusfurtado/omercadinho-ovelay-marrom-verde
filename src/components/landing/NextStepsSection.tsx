@@ -58,7 +58,7 @@ const NextStepsSection = () => {
             <div className="space-y-6">
               {steps.map((step, index) => (
                 <div key={index} className="flex gap-4">
-                  <div className="flex-shrink-0 w-10 h-10 rounded-full bg-brand-yellow flex items-center justify-center font-bold text-brand-brown">
+                  <div className="flex-shrink-0 w-10 h-10 rounded-full bg-[#FFB91F] flex items-center justify-center font-bold text-brand-brown">
                     {step.number}
                   </div>
                   <div>

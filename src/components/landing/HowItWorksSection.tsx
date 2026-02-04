@@ -60,7 +60,7 @@ const HowItWorksSection = () => {
                 <div className="text-center">
                   {/* Icon */}
                   <div className="relative inline-block mb-6">
-                    <div className="w-20 h-20 rounded-2xl bg-brand-yellow flex items-center justify-center mx-auto">
+                    <div className="w-20 h-20 rounded-2xl bg-[#FFB91F] flex items-center justify-center mx-auto">
                       <Icon className="w-10 h-10 text-brand-brown" />
                     </div>
                     <span className="absolute -top-2 -right-2 w-8 h-8 bg-brand-cream rounded-full flex items-center justify-center text-brand-brown font-bold text-sm">

@@ -62,7 +62,7 @@ const BenefitsSection = () => {
                 key={index}
                 className="group bg-background rounded-2xl p-8 shadow-sm hover:shadow-xl transition-all duration-300 border border-border/50 hover:border-primary/30"
               >
-                <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-brand-yellow to-brand-yellow/70 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-[#FFB91F] to-[#FFB91F]/70 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
                   <Icon className="w-7 h-7 text-brand-brown" />
                 </div>
                 

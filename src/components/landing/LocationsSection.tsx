@@ -60,7 +60,7 @@ const LocationsSection = () => {
               />
               
               {/* Overlay */}
-              <div className="absolute inset-0 bg-gradient-to-t from-brand-green via-brand-green/50 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-brand-brown via-brand-brown/50 to-transparent" />
               
               {/* Content */}
               <div className="absolute bottom-0 left-0 right-0 p-6 md:p-8">
